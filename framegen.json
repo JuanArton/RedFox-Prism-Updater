@@ -1,9 +1,9 @@
 {
-  "versionCode": 101,
-  "versionName": "v1.0.1",
-  "downloadUrl": "https://github.com/JuanArton/RedFox-Prism-Updater/releases/download/framegen-v1.0.1/RedFox-Framegen-release-v1.0.1.zip.enc",
-  "size": 1333627,
-  "sha256": "61849148adca0f225dbe3ee96cccd76843c1f386cf9aec3217eb29e62e70a3a8",
-  "signature": "MEUCIQCdJ5Y1ttFxRTRvJ4meWubGRPJnK0bF7uWaDojVQ6uehQIgRksHB4PxeS80RvJg/9uj37MM0sVBkETpMY8AsdLfqAM=",
+  "versionCode": 102,
+  "versionName": "v1.0.2",
+  "downloadUrl": "https://github.com/JuanArton/RedFox-Prism-Updater/releases/download/framegen-v1.0.2/RedFox-Framegen-release-v1.0.2.zip.enc",
+  "size": 1333619,
+  "sha256": "9ffd2a19862f0d065274218bfc51ae7e9dcca467d4cab7691203ebe2ad22de76",
+  "signature": "MEYCIQCQ4jgeGOxlHyxuvSCyBfEAbCz4V1hFZDDYSjAS5pPMhQIhAPEp2sTn60MWoRIB6uknszO8uWju6BFUNGJ/EOXcmbLR",
   "encrypted": true
 }
